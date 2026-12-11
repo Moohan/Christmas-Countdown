@@ -1,9 +1,9 @@
 # Christmas Countdown
 
-A quick and simple Shiny app to countdown to Christmas as part of the LIST 12 days of coding 2024 challenge.
+A tiny Shiny demo from the 2024 LIST 12 Days of Coding challenge. [app.R](app.R) uses lubridate to format the time difference and refreshes the display ten times a second.
 
-It uses [`{lubridate}`](https://lubridate.tidyverse.org/) for the time calculations and the time difference (period) printing.
+The countdown targets **25 December 2024**. It is kept as a historical example and does not roll over to next Christmas. Change the target date in `app.R` to reuse it.
 
-It uses [`shiny::invalidateLater`](https://shiny.posit.co/r/reference/shiny/0.14/invalidatelater.html) to force a refresh 10 times a second.
+The app uses `shiny` and `lubridate`. With both installed, run `shiny::runApp()` from the project root.
 
-[**See it live on Shinyapps.io**](https://jamesmcmahon.shinyapps.io/Christmas_countdown/){.uri}
+[MIT](LICENSE).
